@@ -1,5 +1,18 @@
 # Second-Change-And-Commit
 
+## Contact feature: `feature/contact`
+
+Created `feature/contact`, added `contact.html` with a required name, email,
+and message form, and added a styled Contact button to the Home navigation.
+The form is a template and is not connected to a message-sending service. The
+change was committed with:
+
+```bash
+git switch -c feature/contact
+git add Home.html contact.html
+git commit -m "Add contact page and update navigation links"
+```
+
 ## About feature: `feature/second-change`
 
 Created `feature/second-change` and added `About.html` with site navigation,
