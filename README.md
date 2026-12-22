@@ -1,5 +1,17 @@
 # Second-Change-And-Commit
 
+## About feature: `feature/second-change`
+
+Created `feature/second-change` and added `About.html` with site navigation,
+an About Us heading, introductory text, a link to the Contact page, and a
+footer. The change was committed with:
+
+```bash
+git switch -c feature/second-change
+git add About.html
+git commit -m "Add About page with navigation and content"
+```
+
 ## Shop feature: merge a branch into `main`
 
 Created `feature/third-change` from `main`, added the Shop page and its Home
